@@ -3,7 +3,7 @@
  * Plugin Name:       BookWhip Booking
  * Plugin URI:        https://fekbd.com/plugins/bookwhip-booking/
  * Description:       Appointment booking calendar for service businesses: services, staff with working hours, days off, a step-by-step booking form, email confirmations and a bookings calendar.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            FEKBD
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BWLITE_VERSION', '1.0.1' );
+define( 'BWLITE_VERSION', '1.0.2' );
 define( 'BWLITE_DB_VERSION', '1' );
 define( 'BWLITE_FILE', __FILE__ );
 define( 'BWLITE_DIR', plugin_dir_path( __FILE__ ) );

@@ -4,7 +4,7 @@ Tags: booking, appointment, scheduling, calendar, appointment booking
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -70,6 +70,53 @@ It is made for salons, barbers, clinics, therapists, coaches, consultants, tutor
 * Registers a personal data exporter and eraser for Tools → Export / Erase Personal Data.
 * Adds a suggested text to your privacy policy guide.
 
+= What is free =
+
+Everything on this page is free, with no limits on services, staff or bookings:
+
+* Booking form (block and shortcode) with only free times shown and no double bookings.
+* Unlimited services with duration, price, color, buffers and instant or on-approval booking.
+* Unlimited staff with weekly hours, breaks and time off.
+* Business-wide days off and holidays.
+* Bookings list, week calendar, booking detail and "Add booking" for phone and walk-in customers.
+* Email confirmations with a calendar (.ics) file, cancellation emails and new-booking alerts.
+* Privacy tools (export / erase personal data), no tracking.
+* Free updates and support in the WordPress.org forum.
+
+= BookWhip Pro =
+
+BookWhip Pro is a separate plugin, sold at [bookwhip.app](https://bookwhip.app/#free). It keeps everything above and adds:
+
+**Booking**
+
+* Three booking form layouts (steps, one page, photo catalog) with your colors, font and logo.
+* Drag-and-drop team calendar, dashboard and reports.
+* Add-ons, several lengths per service, price per person, special prices.
+* Group classes, repeating visits, several services in one booking and a waiting list.
+* Locations and shared resources (rooms, chairs, equipment).
+* No-show rules and unfinished-booking reminders.
+
+**Money**
+
+* Deposits or full payment with Stripe, PayPal, Square, Mollie, Razorpay, Paystack, Flutterwave, Mercado Pago, Authorize.net, WooCommerce or pay at the visit.
+* PDF invoices and receipts, refunds, coupons and several currencies.
+* Gift cards, memberships with included visits, and packages.
+* Quotes that turn into jobs and invoices.
+
+**Grow**
+
+* Events with ticket types, QR e-tickets and check-in.
+* SMS and WhatsApp reminders and review requests.
+* Customer page to move, cancel and pay for bookings.
+* Staff app for phones with push notifications, commission and payroll.
+* Google Calendar and Outlook sync, Google Meet, Zoom and Teams links.
+* Elementor widgets, Spanish, French, German and Arabic translations, white label.
+* Spam protection with optional Cloudflare Turnstile.
+* Import from Bookly, Amelia and LatePoint.
+* Private support tickets.
+
+**Moving from free to Pro** takes one click: Pro copies your services, staff hours, days off, customers and bookings, and your booking page keeps working.
+
 == Installation ==
 
 1. In your dashboard go to Plugins → Add New, search for "BookWhip Booking" and click Install, then Activate. Or upload the `bookwhip-booking` folder to `/wp-content/plugins/` and activate it.
@@ -98,7 +145,7 @@ No. Before saving, the plugin locks the staff member, checks the time again and 
 
 = Can customers pay online? =
 
-No. This plugin takes bookings only. The price is shown for information.
+No. This plugin takes bookings only. The price is shown for information. Online payments and deposits are part of BookWhip Pro.
 
 = Which timezone is used? =
 
@@ -111,6 +158,10 @@ The plugin uses `wp_mail()`. Many hosts need an SMTP plugin to deliver email rel
 = Is my data deleted when I delete the plugin? =
 
 Only if you turn on "Delete all plugin data when the plugin is deleted" under Settings. It is off by default.
+
+= Can I move to BookWhip Pro later? =
+
+Yes. BookWhip Pro (sold separately) adds online payments, gift cards, memberships, events and more. Its Data screen copies your services, staff hours, days off, customers and bookings from this plugin in one click, and your booking page keeps working. You can then turn this plugin off. Leave "Delete all plugin data" off until you have checked the copy.
 
 == Screenshots ==
 
@@ -127,6 +178,10 @@ Only if you turn on "Delete all plugin data when the plugin is deleted" under Se
 
 == Changelog ==
 
+= 1.0.2 =
+* New: BookWhip logo in the admin.
+* New: a short note on the Welcome screen about BookWhip Pro, which can copy your services, staff hours, days off, customers and bookings in one click.
+
 = 1.0.1 =
 * Fixed: available times now load on sites that use plain permalinks.
 
@@ -134,6 +189,9 @@ Only if you turn on "Delete all plugin data when the plugin is deleted" under Se
 * First release.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+New admin logo and a note about moving to BookWhip Pro.
 
 = 1.0.1 =
 Fixes loading available times on sites with plain permalinks.

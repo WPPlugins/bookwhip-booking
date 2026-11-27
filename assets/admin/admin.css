@@ -280,3 +280,15 @@ body.bwlite-screen #wpbody-content>.notice,body.bwlite-screen #wpbody-content>.u
 @media (max-width:782px){.bwlite-ways.is-two{grid-template-columns:1fr}}
 /* settings without side nav */
 .bwlite-settings{max-width:1100px}
+
+/* 1.0.2: BookWhip logo + Pro card */
+.bwlite-topbar-mark{width:34px;height:34px;background:none;border-radius:10px;box-shadow:0 6px 14px -8px rgba(124,58,237,.55)}
+.bwlite-topbar-mark svg{width:34px;height:34px;display:block}
+.bwlite-hero-mark{width:60px;height:60px;background:none;box-shadow:0 14px 30px -14px rgba(0,0,0,.45);border-radius:17px}
+.bwlite-hero-mark svg{width:60px;height:60px;display:block}
+.bwlite-pro{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:18px;border-color:color-mix(in srgb,#7c3aed 22%,#e5e7eb);background:linear-gradient(120deg,#faf5ff,#fff 60%)}
+.bwlite-pro h2{margin-bottom:6px}
+.bwlite-pro p{margin:0 0 6px;color:#475569;max-width:720px}
+.bwlite-pro .bwlite-pro-note{margin:0;font-size:13px;color:#6d28d9}
+.bwlite-pro .bwlite-btn{flex:none}
+@media (max-width:700px){.bwlite-pro{flex-direction:column;align-items:flex-start}}
