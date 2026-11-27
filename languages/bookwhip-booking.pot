@@ -1,0 +1,1472 @@
+# Copyright (C) 2026 FEKBD
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: BookWhip Booking 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bookwhip-booking\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-10T17:44:12+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: bookwhip-booking\n"
+
+#. Plugin Name of the plugin
+#: bookwhip-booking.php
+#: includes/admin/class-admin.php:41
+#: includes/admin/class-admin.php:87
+msgid "BookWhip Booking"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: bookwhip-booking.php
+msgid "https://fekbd.com/plugins/bookwhip-booking/"
+msgstr ""
+
+#. Description of the plugin
+#: bookwhip-booking.php
+msgid "Appointment booking calendar for service businesses: services, staff with working hours, days off, a step-by-step booking form, email confirmations and a bookings calendar."
+msgstr ""
+
+#. Author of the plugin
+#: bookwhip-booking.php
+msgid "FEKBD"
+msgstr ""
+
+#. Author URI of the plugin
+#: bookwhip-booking.php
+msgid "https://fekbd.com/"
+msgstr ""
+
+#: includes/admin/class-admin.php:44
+#: includes/admin/class-welcome-page.php:74
+msgid "Welcome to BookWhip Booking"
+msgstr ""
+
+#: includes/admin/class-admin.php:44
+msgid "Welcome"
+msgstr ""
+
+#: includes/admin/class-admin.php:45
+#: includes/admin/class-bookings-page.php:130
+#: includes/admin/class-bookings-page.php:300
+#: includes/admin/class-bookings-page.php:344
+msgid "Bookings"
+msgstr ""
+
+#: includes/admin/class-admin.php:46
+#: includes/admin/class-services-page.php:103
+#: includes/admin/class-services-page.php:166
+#: includes/admin/class-staff-page.php:178
+#: includes/admin/class-staff-page.php:251
+msgid "Services"
+msgstr ""
+
+#: includes/admin/class-admin.php:47
+#: includes/admin/class-bookings-page.php:197
+#: includes/admin/class-bookings-page.php:364
+#: includes/admin/class-staff-page.php:168
+#: includes/admin/class-staff-page.php:214
+msgid "Staff"
+msgstr ""
+
+#: includes/admin/class-admin.php:48
+#: includes/admin/class-days-off-page.php:35
+msgid "Days off"
+msgstr ""
+
+#: includes/admin/class-admin.php:49
+#: includes/admin/class-admin.php:111
+#: includes/admin/class-settings-page.php:122
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-admin.php:50
+#: includes/admin/class-how-to-page.php:35
+msgid "How to use BookWhip Booking"
+msgstr ""
+
+#: includes/admin/class-admin.php:50
+#: includes/admin/class-admin.php:96
+#: includes/admin/class-welcome-page.php:99
+msgid "How to use"
+msgstr ""
+
+#: includes/admin/class-admin.php:94
+msgid "View booking page"
+msgstr ""
+
+#: includes/admin/class-admin.php:112
+msgid "Get started"
+msgstr ""
+
+#: includes/admin/class-admin.php:132
+#: includes/admin/class-staff-page.php:240
+msgid "Break"
+msgstr ""
+
+#: includes/admin/class-admin.php:133
+#: includes/admin/class-staff-page.php:240
+msgid "Remove break"
+msgstr ""
+
+#: includes/admin/class-admin.php:143
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/admin/class-admin.php:158
+msgid "Something went wrong."
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:48
+msgid "Unknown action."
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:101
+msgid "Status updated."
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:102
+msgid "Booking added."
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:126
+msgid "List"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:127
+msgid "Week"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:138
+#: includes/admin/class-bookings-page.php:344
+#: includes/admin/class-bookings-page.php:377
+msgid "Add booking"
+msgstr ""
+
+#. translators: %d: number of bookings
+#: includes/admin/class-bookings-page.php:168
+#, php-format
+msgid "%d booking"
+msgid_plural "%d bookings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-bookings-page.php:174
+msgid "Upcoming"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:174
+msgid "Past"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:174
+msgid "All"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:187
+#: includes/admin/class-bookings-page.php:197
+#: includes/admin/class-bookings-page.php:322
+#: includes/admin/class-services-page.php:118
+#: includes/admin/class-services-page.php:212
+#: includes/admin/class-staff-page.php:178
+#: includes/admin/class-staff-page.php:270
+#: includes/class-privacy.php:120
+msgid "Status"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:188
+msgid "All statuses"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:193
+msgid "Name, email, phone, number…"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:193
+msgid "Search bookings"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:194
+msgid "Filter"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:197
+#: includes/admin/class-bookings-page.php:306
+msgid "When"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:197
+#: includes/admin/class-bookings-page.php:354
+#: includes/admin/class-services-page.php:118
+#: includes/class-privacy.php:112
+msgid "Service"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:197
+#: includes/admin/class-bookings-page.php:330
+msgid "Customer"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:200
+msgid "No bookings found."
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:246
+msgid "Previous week"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:247
+msgid "Today"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:248
+msgid "Next week"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:290
+#: includes/repo/class-bookings.php:170
+msgid "Booking not found."
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:300
+msgid "(deleted service)"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:304
+msgid "Appointment"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:307
+msgid "With"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:308
+#: includes/admin/class-services-page.php:118
+#: includes/admin/class-services-page.php:188
+msgid "Price"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:310
+#: includes/admin/class-bookings-page.php:374
+#: includes/class-privacy.php:124
+msgid "Notes"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:312
+msgid "Booked"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:312
+msgid "added by staff"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:312
+msgid "online"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:314
+msgid "Customer timezone"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:328
+msgid "The customer gets an email when a pending booking is confirmed or a booking is cancelled."
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:346
+msgid "No active services"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:346
+msgid "Add a service and a staff member with working hours first."
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:346
+#: includes/admin/class-services-page.php:104
+#: includes/admin/class-services-page.php:110
+msgid "Add service"
+msgstr ""
+
+#. translators: 1: service name, 2: minutes
+#: includes/admin/class-bookings-page.php:359
+#, php-format
+msgid "%1$s · %2$d min"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:364
+#: includes/admin/class-how-to-page.php:75
+#: includes/class-frontend.php:53
+#: includes/class-frontend.php:155
+msgid "Any available"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:365
+msgid "Date"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:366
+msgid "Time"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:369
+#: includes/class-frontend.php:59
+msgid "First name"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:370
+#: includes/class-frontend.php:60
+msgid "Last name"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:371
+#: includes/admin/class-staff-page.php:266
+#: includes/class-frontend.php:61
+#: includes/class-privacy.php:89
+msgid "Email"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:372
+#: includes/admin/class-staff-page.php:267
+#: includes/class-frontend.php:62
+#: includes/class-privacy.php:93
+msgid "Phone"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:375
+msgid "Confirm right away"
+msgstr ""
+
+#: includes/admin/class-bookings-page.php:376
+msgid "The time is checked against working hours, breaks, days off, minimum notice and other bookings, the same as online. The customer gets the usual email."
+msgstr ""
+
+#: includes/admin/class-days-off-page.php:35
+msgid "Holidays for the whole business and time off for each person. No bookings can be made in these times. Leave the hours empty for whole days."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:29
+msgid "Copy"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:35
+msgid "Put the booking form on any page with the block editor or a shortcode."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:36
+msgid "Create a new page"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:41
+#: assets/js/block.js:16
+msgid "BookWhip Booking · Booking Form"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:43
+msgid "Block editor"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:44
+msgid "Add the Booking Form block"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:46
+msgid "Open or create a page and click the + button."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:47
+msgid "Search for <b>BookWhip</b> and choose <b>Booking Form</b>."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:48
+msgid "Optional: in the right sidebar pick a service or specialist to start with."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:49
+msgid "Publish the page."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:51
+msgid "Open the block editor"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:58
+msgid "Shortcode"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:59
+msgid "Paste a shortcode"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:61
+msgid "Build the shortcode below, or copy the plain one."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:62
+msgid "Paste it into a Shortcode block, a classic editor page or any page builder."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:63
+msgid "Works with every theme."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:71
+msgid "Shortcode builder"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:72
+msgid "Make a form that starts with one service or one specialist, for example a “Book a massage” form on your Massage page."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:74
+#: assets/js/block.js:33
+msgid "Start with service"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:74
+msgid "All services (customer chooses)"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:75
+#: assets/js/block.js:39
+msgid "Specialist"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:79
+msgid "Attribute"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:79
+msgid "What it does"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:81
+msgid "Skips the service step and starts with this service."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:82
+msgid "Books only this specialist and shows only their services."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:88
+msgid "Your booking page"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:89
+msgid "Created for you on activation. You can rename it, restyle it or move the shortcode anywhere."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:93
+#: includes/class-installer.php:40
+msgid "Book an Appointment"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:93
+msgid "Missing or not published. Create a page with the shortcode [bwlite_booking]."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:94
+msgid "View"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:94
+#: includes/admin/class-services-page.php:133
+#: includes/admin/class-staff-page.php:187
+#: includes/admin/class-welcome-page.php:92
+msgid "Edit"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:98
+msgid "Add it to your menu"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:98
+msgid "<i>Appearance → Menus</i> (or <i>Editor → Navigation</i> in block themes) → add <i>Book an Appointment</i>."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:99
+msgid "Link any button"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:99
+msgid "Point “Book now” buttons to the booking page."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:100
+msgid "Fits your theme"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:100
+msgid "The form uses your theme’s fonts, so it fits any design."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:106
+msgid "What happens after a customer books"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:108
+#: assets/js/block.js:31
+msgid "Booking form"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:108
+msgid "Service, specialist, time and details. No account needed."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:109
+msgid "Emails"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:109
+msgid "The customer gets a confirmation (with a calendar file); you get a “new booking” email."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:110
+msgid "On approval services"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:110
+msgid "The booking waits as Pending until you confirm it under Bookings."
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:111
+msgid "After the visit"
+msgstr ""
+
+#: includes/admin/class-how-to-page.php:111
+msgid "Mark it Completed or No-show to keep your list tidy."
+msgstr ""
+
+#: includes/admin/class-services-page.php:79
+msgid "Service created."
+msgstr ""
+
+#: includes/admin/class-services-page.php:80
+msgid "Service updated."
+msgstr ""
+
+#: includes/admin/class-services-page.php:81
+msgid "Service deleted."
+msgstr ""
+
+#: includes/admin/class-services-page.php:98
+msgid "Instant"
+msgstr ""
+
+#: includes/admin/class-services-page.php:99
+#: includes/admin/class-services-page.php:202
+msgid "On approval"
+msgstr ""
+
+#: includes/admin/class-services-page.php:103
+msgid "What customers can book."
+msgstr ""
+
+#: includes/admin/class-services-page.php:108
+msgid "No services yet"
+msgstr ""
+
+#: includes/admin/class-services-page.php:109
+msgid "Add your first service, for example “Consultation, 30 minutes”."
+msgstr ""
+
+#: includes/admin/class-services-page.php:118
+msgid "Duration"
+msgstr ""
+
+#: includes/admin/class-services-page.php:118
+msgid "Booking"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/admin/class-services-page.php:126
+#, php-format
+msgid "%d min"
+msgid_plural "%d min"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-services-page.php:131
+#: includes/admin/class-services-page.php:213
+#: includes/admin/class-staff-page.php:186
+#: includes/admin/class-staff-page.php:270
+msgid "Active"
+msgstr ""
+
+#: includes/admin/class-services-page.php:131
+#: includes/admin/class-services-page.php:214
+#: includes/admin/class-staff-page.php:186
+#: includes/admin/class-staff-page.php:270
+msgid "Inactive"
+msgstr ""
+
+#: includes/admin/class-services-page.php:134
+msgid "Delete this service? Existing bookings are kept."
+msgstr ""
+
+#: includes/admin/class-services-page.php:134
+#: includes/admin/class-staff-page.php:187
+msgid "Delete"
+msgstr ""
+
+#: includes/admin/class-services-page.php:166
+msgid "Edit service"
+msgstr ""
+
+#: includes/admin/class-services-page.php:166
+msgid "New service"
+msgstr ""
+
+#: includes/admin/class-services-page.php:174
+msgid "Details"
+msgstr ""
+
+#: includes/admin/class-services-page.php:175
+#: includes/admin/class-staff-page.php:178
+#: includes/admin/class-staff-page.php:265
+#: includes/class-privacy.php:85
+msgid "Name"
+msgstr ""
+
+#: includes/admin/class-services-page.php:175
+msgid "e.g. Haircut"
+msgstr ""
+
+#: includes/admin/class-services-page.php:176
+msgid "Description"
+msgstr ""
+
+#: includes/admin/class-services-page.php:178
+msgid "Category"
+msgstr ""
+
+#: includes/admin/class-services-page.php:179
+msgid "— None —"
+msgstr ""
+
+#: includes/admin/class-services-page.php:184
+msgid "Or new category"
+msgstr ""
+
+#: includes/admin/class-services-page.php:187
+msgid "Duration (minutes)"
+msgstr ""
+
+#: includes/admin/class-services-page.php:191
+msgid "Buffer before (min)"
+msgstr ""
+
+#: includes/admin/class-services-page.php:192
+msgid "Buffer after (min)"
+msgstr ""
+
+#: includes/admin/class-services-page.php:194
+msgid "The price is shown to customers only. Buffers keep free time before or after each appointment."
+msgstr ""
+
+#: includes/admin/class-services-page.php:198
+msgid "How customers book"
+msgstr ""
+
+#: includes/admin/class-services-page.php:201
+msgid "Instant booking"
+msgstr ""
+
+#: includes/admin/class-services-page.php:201
+msgid "Confirmed right away."
+msgstr ""
+
+#: includes/admin/class-services-page.php:202
+msgid "You confirm each booking."
+msgstr ""
+
+#: includes/admin/class-services-page.php:211
+#: includes/admin/class-staff-page.php:269
+msgid "Color"
+msgstr ""
+
+#: includes/admin/class-services-page.php:218
+#: includes/admin/class-staff-page.php:273
+msgid "Save changes"
+msgstr ""
+
+#: includes/admin/class-services-page.php:218
+msgid "Create service"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:33
+msgid "US dollar"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:34
+msgid "Euro"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:35
+msgid "Pound sterling"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:36
+msgid "Canadian dollar"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:37
+msgid "Australian dollar"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:38
+msgid "New Zealand dollar"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:39
+msgid "Swiss franc"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:40
+msgid "Swedish krona"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:41
+msgid "Norwegian krone"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:42
+msgid "Danish krone"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:43
+msgid "Polish złoty"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:44
+msgid "Indian rupee"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:45
+msgid "Bangladeshi taka"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:46
+msgid "Pakistani rupee"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:47
+msgid "UAE dirham"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:48
+msgid "Saudi riyal"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:49
+msgid "South African rand"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:50
+msgid "Nigerian naira"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:51
+msgid "Brazilian real"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:52
+msgid "Mexican peso"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:53
+msgid "Japanese yen"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:54
+msgid "Singapore dollar"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:55
+msgid "Malaysian ringgit"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:56
+msgid "Philippine peso"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:57
+msgid "Turkish lira"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:122
+msgid "Your business, booking rules and data."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:126
+msgid "Settings saved."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:127
+msgid "Settings saved, but the notification email was not valid and was not changed."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:134
+msgid "Business"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:134
+msgid "Shown in emails to customers."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:137
+msgid "Business name"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:144
+msgid "Notification email"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:145
+msgid "New bookings are sent here. Customers can reply to it."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:151
+msgid "Currency"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:152
+msgid "Used to show service prices. The symbol is optional; without it the code is shown."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:154
+msgid "Code"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:158
+msgid "Symbol"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:164
+msgid "Booking rules"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:164
+msgid "When customers can book and which start times they see."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:167
+msgid "Time step"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:168
+msgid "How often a start time is offered (9:00, 9:15, 9:30 …)."
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/admin/class-settings-page.php:173
+#, php-format
+msgid "Every %d minutes"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:179
+msgid "Minimum notice"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:180
+msgid "How soon before the start a customer can still book."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:182
+msgid "minutes"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:186
+msgid "Booking window"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:187
+msgid "How far ahead customers can book."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:189
+msgid "days ahead"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:195
+msgid "Data"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:195
+msgid "Personal data export and erase work from Tools → Export / Erase Personal Data."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:198
+msgid "Uninstall"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:199
+msgid "Off by default, so your services, staff and bookings are kept if you reinstall."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:201
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:206
+msgid "Changes apply right away to new bookings."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:206
+msgid "Save settings"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:107
+msgid "Saved."
+msgstr ""
+
+#: includes/admin/class-staff-page.php:108
+msgid "Staff member deleted."
+msgstr ""
+
+#: includes/admin/class-staff-page.php:109
+msgid "Time off added."
+msgstr ""
+
+#: includes/admin/class-staff-page.php:110
+msgid "Time off removed."
+msgstr ""
+
+#: includes/admin/class-staff-page.php:158
+msgid "No hours set"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:168
+msgid "The people customers book, with their services and working hours."
+msgstr ""
+
+#: includes/admin/class-staff-page.php:169
+#: includes/admin/class-staff-page.php:172
+msgid "Add staff member"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:172
+msgid "No staff yet"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:172
+msgid "Add yourself first. Even a one-person business needs working hours."
+msgstr ""
+
+#: includes/admin/class-staff-page.php:178
+msgid "Contact"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:178
+msgid "Works on"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:187
+msgid "Delete this staff member with their hours and time off? Existing bookings are kept."
+msgstr ""
+
+#: includes/admin/class-staff-page.php:214
+msgid "New staff member"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:221
+msgid "Weekly hours"
+msgstr ""
+
+#. translators: %s: timezone
+#: includes/admin/class-staff-page.php:225
+#, php-format
+msgid "Times are in %s."
+msgstr ""
+
+#: includes/admin/class-staff-page.php:237
+#: includes/admin/class-staff-page.php:318
+#: includes/admin/class-welcome-page.php:92
+msgid "Start"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:237
+#: includes/admin/class-staff-page.php:318
+msgid "End"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:243
+msgid "+ Add break"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:245
+msgid "Day off"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:253
+msgid "Add services first."
+msgstr ""
+
+#: includes/admin/class-staff-page.php:264
+msgid "Profile"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:273
+msgid "Create staff member"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:278
+#: includes/admin/class-staff-page.php:297
+msgid "Time off"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:299
+msgid "Whole business"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:301
+msgid "Remove"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:305
+msgid "Nothing planned."
+msgstr ""
+
+#: includes/admin/class-staff-page.php:312
+msgid "Who"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:312
+msgid "Whole business (holiday)"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:316
+msgid "From"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:317
+msgid "To"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:318
+msgid "Hours (optional)"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:319
+msgid "Note"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:319
+msgid "e.g. Vacation"
+msgstr ""
+
+#: includes/admin/class-staff-page.php:320
+msgid "Add"
+msgstr ""
+
+#: includes/admin/class-welcome-page.php:59
+msgid "Add your services"
+msgstr ""
+
+#: includes/admin/class-welcome-page.php:59
+msgid "Name, duration, price, and whether bookings are confirmed instantly or on approval."
+msgstr ""
+
+#: includes/admin/class-welcome-page.php:60
+msgid "Add staff and working hours"
+msgstr ""
+
+#: includes/admin/class-welcome-page.php:60
+msgid "Who does the work, on which days, with breaks and days off."
+msgstr ""
+
+#: includes/admin/class-welcome-page.php:61
+msgid "Put the booking form on your site"
+msgstr ""
+
+#: includes/admin/class-welcome-page.php:61
+msgid "A “Book an Appointment” page was created for you. You can also use the block or the shortcode anywhere."
+msgstr ""
+
+#. translators: %s: version
+#: includes/admin/class-welcome-page.php:71
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: includes/admin/class-welcome-page.php:75
+msgid "Let customers book appointments on your website: services, staff with working hours, days off, email confirmations and a bookings calendar."
+msgstr ""
+
+#: includes/admin/class-welcome-page.php:77
+msgid "Set up staff & hours"
+msgstr ""
+
+#: includes/admin/class-welcome-page.php:77
+msgid "Add your first service"
+msgstr ""
+
+#: includes/admin/class-welcome-page.php:78
+msgid "Add the form to your site"
+msgstr ""
+
+#: includes/admin/class-welcome-page.php:86
+msgid "Get started in three steps"
+msgstr ""
+
+#: includes/admin/class-welcome-page.php:99
+msgid "Put the booking form on any page with the block or a shortcode."
+msgstr ""
+
+#: includes/admin/class-welcome-page.php:100
+msgid "Business name, notification email, currency and booking rules."
+msgstr ""
+
+#: includes/admin/class-welcome-page.php:123
+msgid "Upcoming bookings"
+msgstr ""
+
+#: includes/admin/class-welcome-page.php:123
+msgid "All bookings"
+msgstr ""
+
+#. translators: %s: service name
+#: includes/class-emails.php:95
+#, php-format
+msgid "Service: %s"
+msgstr ""
+
+#. translators: 1: date, 2: time
+#: includes/class-emails.php:97
+#, php-format
+msgid "When: %1$s at %2$s"
+msgstr ""
+
+#. translators: %s: staff name
+#: includes/class-emails.php:101
+#, php-format
+msgid "With: %s"
+msgstr ""
+
+#. translators: %s: price
+#: includes/class-emails.php:105
+#, php-format
+msgid "Price: %s"
+msgstr ""
+
+#. translators: %s: booking number
+#: includes/class-emails.php:108
+#, php-format
+msgid "Booking number: %s"
+msgstr ""
+
+#. translators: %s: customer first name
+#: includes/class-emails.php:124
+#, php-format
+msgid "Hi %s,"
+msgstr ""
+
+#. translators: 1: service, 2: date
+#: includes/class-emails.php:127
+#, php-format
+msgid "Your booking is confirmed: %1$s, %2$s"
+msgstr ""
+
+#: includes/class-emails.php:128
+msgid "Your booking is confirmed. We look forward to seeing you."
+msgstr ""
+
+#: includes/class-emails.php:129
+msgid "A calendar file is attached. Need to change something? Just reply to this email."
+msgstr ""
+
+#. translators: 1: service, 2: date
+#: includes/class-emails.php:132
+#, php-format
+msgid "Your booking was cancelled: %1$s, %2$s"
+msgstr ""
+
+#: includes/class-emails.php:133
+msgid "Your booking was cancelled."
+msgstr ""
+
+#. translators: %s: booking page URL
+#: includes/class-emails.php:136
+#, php-format
+msgid "You can book again any time: %s"
+msgstr ""
+
+#. translators: 1: service, 2: date
+#: includes/class-emails.php:139
+#, php-format
+msgid "We received your booking: %1$s, %2$s"
+msgstr ""
+
+#: includes/class-emails.php:140
+msgid "Thank you for your booking request. We will confirm it shortly."
+msgstr ""
+
+#: includes/class-emails.php:141
+msgid "Need to change something? Just reply to this email."
+msgstr ""
+
+#. translators: 1: service, 2: date, 3: time
+#: includes/class-emails.php:174
+#, php-format
+msgid "New booking: %1$s, %2$s %3$s"
+msgstr ""
+
+#. translators: 1: name, 2: email, 3: phone
+#: includes/class-emails.php:177
+#, php-format
+msgid "Customer: %1$s · %2$s · %3$s"
+msgstr ""
+
+#. translators: %s: status
+#: includes/class-emails.php:179
+#, php-format
+msgid "Status: %s"
+msgstr ""
+
+#. translators: %s: customer notes
+#: includes/class-emails.php:182
+#, php-format
+msgid "Notes: %s"
+msgstr ""
+
+#. translators: %s: admin URL
+#: includes/class-emails.php:189
+#, php-format
+msgid "Open the booking: %s"
+msgstr ""
+
+#: includes/class-frontend.php:51
+msgid "Choose a service"
+msgstr ""
+
+#: includes/class-frontend.php:52
+msgid "Choose a specialist"
+msgstr ""
+
+#: includes/class-frontend.php:54
+msgid "First free person"
+msgstr ""
+
+#: includes/class-frontend.php:55
+msgid "Pick a date and time"
+msgstr ""
+
+#: includes/class-frontend.php:56
+msgid "Your details"
+msgstr ""
+
+#: includes/class-frontend.php:57
+msgid "No free times on this day. Try another date."
+msgstr ""
+
+#: includes/class-frontend.php:58
+#: includes/class-frontend.php:99
+msgid "Loading…"
+msgstr ""
+
+#: includes/class-frontend.php:63
+msgid "Anything we should know?"
+msgstr ""
+
+#: includes/class-frontend.php:64
+msgid "Confirm booking"
+msgstr ""
+
+#: includes/class-frontend.php:65
+msgid "Back"
+msgstr ""
+
+#: includes/class-frontend.php:66
+msgid "min"
+msgstr ""
+
+#: includes/class-frontend.php:67
+msgid "You’re booked!"
+msgstr ""
+
+#: includes/class-frontend.php:68
+msgid "Request received — we’ll confirm soon."
+msgstr ""
+
+#: includes/class-frontend.php:69
+#: includes/class-privacy.php:108
+msgid "Booking number"
+msgstr ""
+
+#: includes/class-frontend.php:70
+msgid "We sent the details to your email."
+msgstr ""
+
+#: includes/class-frontend.php:71
+msgid "Book another"
+msgstr ""
+
+#: includes/class-frontend.php:72
+msgid "Times shown in"
+msgstr ""
+
+#: includes/class-frontend.php:73
+msgid "Online booking is not available yet."
+msgstr ""
+
+#: includes/class-frontend.php:74
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-frontend.php:143
+msgid "— Let the customer choose —"
+msgstr ""
+
+#: includes/class-privacy.php:35
+msgid "BookWhip Booking appointments"
+msgstr ""
+
+#: includes/class-privacy.php:49
+msgid "BookWhip Booking customer data"
+msgstr ""
+
+#: includes/class-privacy.php:81
+msgid "Booking customer profile"
+msgstr ""
+
+#: includes/class-privacy.php:104
+msgid "Appointments"
+msgstr ""
+
+#: includes/class-privacy.php:116
+msgid "Starts (UTC)"
+msgstr ""
+
+#: includes/class-privacy.php:158
+msgid "Deleted"
+msgstr ""
+
+#: includes/class-privacy.php:159
+msgid "customer"
+msgstr ""
+
+#: includes/class-privacy.php:177
+msgid "BookWhip Booking: personal details were removed. Appointment records were kept without them."
+msgstr ""
+
+#: includes/class-privacy.php:187
+msgid "When you book an appointment, we store your name, email address, phone number, your notes and the details of your appointment. We use them to provide the service and to send you booking emails. You can ask us for a copy of your data or to delete it."
+msgstr ""
+
+#: includes/class-rest.php:87
+msgid "Your session expired. Please reload the page."
+msgstr ""
+
+#: includes/class-rest.php:102
+msgid "Too many bookings from this connection. Please try again later."
+msgstr ""
+
+#: includes/class-util.php:76
+msgid "Pending"
+msgstr ""
+
+#: includes/class-util.php:77
+msgid "Confirmed"
+msgstr ""
+
+#: includes/class-util.php:78
+msgid "Completed"
+msgstr ""
+
+#: includes/class-util.php:79
+msgid "Cancelled"
+msgstr ""
+
+#: includes/class-util.php:80
+msgid "No-show"
+msgstr ""
+
+#: includes/repo/class-bookings.php:31
+#: includes/repo/class-staff.php:64
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/repo/class-bookings.php:35
+msgid "Please enter your name."
+msgstr ""
+
+#: includes/repo/class-bookings.php:77
+msgid "This service cannot be booked."
+msgstr ""
+
+#: includes/repo/class-bookings.php:81
+msgid "Please choose a time."
+msgstr ""
+
+#: includes/repo/class-bookings.php:95
+#: includes/repo/class-bookings.php:143
+msgid "Sorry, this time is no longer available. Please pick another one."
+msgstr ""
+
+#: includes/repo/class-bookings.php:173
+msgid "Unknown status."
+msgstr ""
+
+#: includes/repo/class-bookings.php:182
+msgid "This time is no longer free for this staff member."
+msgstr ""
+
+#: includes/repo/class-services.php:58
+msgid "Please enter a service name."
+msgstr ""
+
+#: includes/repo/class-services.php:62
+msgid "Duration must be between 5 and 1440 minutes."
+msgstr ""
+
+#: includes/repo/class-services.php:97
+#: includes/repo/class-services.php:103
+msgid "The service could not be saved."
+msgstr ""
+
+#: includes/repo/class-staff.php:60
+msgid "Please enter a name."
+msgstr ""
+
+#: includes/repo/class-staff.php:83
+msgid "The staff member could not be saved."
+msgstr ""
+
+#. translators: %s: weekday
+#: includes/repo/class-staff.php:198
+#, php-format
+msgid "%s: the end time must be after the start time."
+msgstr ""
+
+#. translators: %s: weekday
+#: includes/repo/class-staff.php:210
+#, php-format
+msgid "%s: a break must start and end inside the working hours."
+msgstr ""
+
+#: includes/repo/class-staff.php:278
+msgid "Unknown staff member."
+msgstr ""
+
+#: includes/repo/class-staff.php:285
+#: includes/repo/class-staff.php:295
+msgid "Please enter valid dates."
+msgstr ""
+
+#: includes/repo/class-staff.php:298
+msgid "The end must be after the start."
+msgstr ""
+
+#: assets/js/block.js:17
+msgid "Appointment booking form: service, specialist, date and time, details."
+msgstr ""
+
+#: assets/js/block.js:20
+msgid "booking"
+msgstr ""
+
+#: assets/js/block.js:20
+msgid "appointment"
+msgstr ""
