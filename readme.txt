@@ -4,7 +4,7 @@ Tags: booking, appointment, scheduling, calendar, appointment booking
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -178,6 +178,9 @@ Yes. BookWhip Pro (sold separately) adds online payments, gift cards, membership
 
 == Changelog ==
 
+= 1.0.3 =
+* Changed: BookWhip Pro links now point to the new site, bookwhip.app.
+
 = 1.0.2 =
 * New: BookWhip logo in the admin.
 * New: a short note on the Welcome screen about BookWhip Pro, which can copy your services, staff hours, days off, customers and bookings in one click.
@@ -189,6 +192,9 @@ Yes. BookWhip Pro (sold separately) adds online payments, gift cards, membership
 * First release.
 
 == Upgrade Notice ==
+
+= 1.0.3 =
+Updated BookWhip Pro links to bookwhip.app.
 
 = 1.0.2 =
 New admin logo and a note about moving to BookWhip Pro.

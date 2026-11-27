@@ -17,7 +17,7 @@ class Admin {
 	const CAP = 'bwlite_manage';
 
 	/** BookWhip Pro: Free vs Pro comparison. */
-	const PRO = 'https://bookwhip.fekbd.com/#free';
+	const PRO = 'https://bookwhip.app/#free';
 
 	/**
 	 * Hooks.
